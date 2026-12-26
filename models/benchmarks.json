@@ -1,0 +1,58 @@
+{
+    "dataset_rows": 34933,
+    "best_regressor": "CatBoost Regressor",
+    "features": [
+        "lat",
+        "lon",
+        "elevation",
+        "ndvi",
+        "evi",
+        "month",
+        "doy"
+    ],
+    "regression": {
+        "LightGBM Regressor": {
+            "R2": 0.8485,
+            "RMSE": 2.643,
+            "MAE": 2.039
+        },
+        "CatBoost Regressor": {
+            "R2": 0.856,
+            "RMSE": 2.578,
+            "MAE": 1.995
+        },
+        "XGBoost Regressor": {
+            "R2": 0.8475,
+            "RMSE": 2.654,
+            "MAE": 2.056
+        },
+        "Random Forest Regressor": {
+            "R2": 0.8384,
+            "RMSE": 2.73,
+            "MAE": 2.111
+        }
+    },
+    "classification": {
+        "XGBoost Classifier": {
+            "Accuracy": 79.8,
+            "F1_Score": 79.69
+        },
+        "Random Forest Classifier": {
+            "Accuracy": 79.53,
+            "F1_Score": 79.21
+        },
+        "Support Vector Machine (SVM)": {
+            "Accuracy": 79.98,
+            "F1_Score": 79.55
+        }
+    },
+    "shap_importance": {
+        "doy": 3.2324,
+        "elevation": 1.8233,
+        "month": 1.6635,
+        "lat": 0.672,
+        "ndvi": 0.6167,
+        "lon": 0.4717,
+        "evi": 0.2802
+    }
+}

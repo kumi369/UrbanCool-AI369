@@ -1,0 +1,136 @@
+ID,Category,Latitude,Longitude
+Dehradun_Dehradun City_Core,Dehradun,30.3165,78.0322
+Dehradun_Dehradun City_SemiUrban,Dehradun,30.3345,78.0502
+Dehradun_Dehradun City_RuralBuffer,Dehradun,30.2915,78.0542
+Dehradun_Rishikesh_Core,Dehradun,30.0869,78.2676
+Dehradun_Rishikesh_SemiUrban,Dehradun,30.1049,78.2856
+Dehradun_Rishikesh_RuralBuffer,Dehradun,30.0619,78.2896
+Dehradun_Mussoorie_Core,Dehradun,30.4598,78.0644
+Dehradun_Mussoorie_SemiUrban,Dehradun,30.4778,78.0824
+Dehradun_Mussoorie_RuralBuffer,Dehradun,30.4348,78.0864
+Dehradun_Vikasnagar_Core,Dehradun,30.4682,77.7712
+Dehradun_Vikasnagar_SemiUrban,Dehradun,30.4862,77.7892
+Dehradun_Vikasnagar_RuralBuffer,Dehradun,30.4432,77.7932
+Dehradun_Doiwala_Core,Dehradun,30.1764,78.1245
+Dehradun_Doiwala_SemiUrban,Dehradun,30.1944,78.1425
+Dehradun_Doiwala_RuralBuffer,Dehradun,30.1514,78.1465
+Haridwar_Haridwar City_Core,Haridwar,29.9457,78.1642
+Haridwar_Haridwar City_SemiUrban,Haridwar,29.9637,78.1822
+Haridwar_Haridwar City_RuralBuffer,Haridwar,29.9207,78.1862
+Haridwar_Roorkee_Core,Haridwar,29.8543,77.888
+Haridwar_Roorkee_SemiUrban,Haridwar,29.8723,77.906
+Haridwar_Roorkee_RuralBuffer,Haridwar,29.8293,77.91
+Haridwar_Laksar_Core,Haridwar,29.7586,78.0402
+Haridwar_Laksar_SemiUrban,Haridwar,29.7766,78.0582
+Haridwar_Laksar_RuralBuffer,Haridwar,29.7336,78.0622
+Haridwar_Manglaur_Core,Haridwar,29.7918,77.8785
+Haridwar_Manglaur_SemiUrban,Haridwar,29.8098,77.8965
+Haridwar_Manglaur_RuralBuffer,Haridwar,29.7668,77.9005
+Tehri Garhwal_New Tehri_Core,Tehri Garhwal,30.3753,78.4337
+Tehri Garhwal_New Tehri_SemiUrban,Tehri Garhwal,30.3933,78.4517
+Tehri Garhwal_New Tehri_RuralBuffer,Tehri Garhwal,30.3503,78.4557
+Tehri Garhwal_Chamba_Core,Tehri Garhwal,30.3458,78.3932
+Tehri Garhwal_Chamba_SemiUrban,Tehri Garhwal,30.3638,78.4112
+Tehri Garhwal_Chamba_RuralBuffer,Tehri Garhwal,30.3208,78.4152
+Tehri Garhwal_Narendra Nagar_Core,Tehri Garhwal,30.161,78.2868
+Tehri Garhwal_Narendra Nagar_SemiUrban,Tehri Garhwal,30.179,78.3048
+Tehri Garhwal_Narendra Nagar_RuralBuffer,Tehri Garhwal,30.136,78.3088
+Tehri Garhwal_Devprayag_Core,Tehri Garhwal,30.1459,78.5993
+Tehri Garhwal_Devprayag_SemiUrban,Tehri Garhwal,30.1639,78.6173
+Tehri Garhwal_Devprayag_RuralBuffer,Tehri Garhwal,30.1209,78.6213
+Pauri Garhwal_Pauri_Core,Pauri Garhwal,30.1489,78.7747
+Pauri Garhwal_Pauri_SemiUrban,Pauri Garhwal,30.1669,78.7927
+Pauri Garhwal_Pauri_RuralBuffer,Pauri Garhwal,30.1239,78.7967
+Pauri Garhwal_Kotdwar_Core,Pauri Garhwal,29.7464,78.523
+Pauri Garhwal_Kotdwar_SemiUrban,Pauri Garhwal,29.7644,78.541
+Pauri Garhwal_Kotdwar_RuralBuffer,Pauri Garhwal,29.7214,78.545
+Pauri Garhwal_Srinagar_Core,Pauri Garhwal,30.2224,78.7834
+Pauri Garhwal_Srinagar_SemiUrban,Pauri Garhwal,30.2404,78.8014
+Pauri Garhwal_Srinagar_RuralBuffer,Pauri Garhwal,30.1974,78.8054
+Uttarkashi_Uttarkashi_Core,Uttarkashi,30.7268,78.4354
+Uttarkashi_Uttarkashi_SemiUrban,Uttarkashi,30.7448,78.4534
+Uttarkashi_Uttarkashi_RuralBuffer,Uttarkashi,30.7018,78.4574
+Uttarkashi_Barkot_Core,Uttarkashi,30.8087,78.2045
+Uttarkashi_Barkot_SemiUrban,Uttarkashi,30.8267,78.2225
+Uttarkashi_Barkot_RuralBuffer,Uttarkashi,30.7837,78.2265
+Uttarkashi_Purola_Core,Uttarkashi,30.8767,78.0815
+Uttarkashi_Purola_SemiUrban,Uttarkashi,30.8947,78.0995
+Uttarkashi_Purola_RuralBuffer,Uttarkashi,30.8517,78.1035
+Chamoli_Gopeshwar_Core,Chamoli,30.4095,79.3189
+Chamoli_Gopeshwar_SemiUrban,Chamoli,30.4275,79.3369
+Chamoli_Gopeshwar_RuralBuffer,Chamoli,30.3845,79.3409
+Chamoli_Joshimath_Core,Chamoli,30.5506,79.566
+Chamoli_Joshimath_SemiUrban,Chamoli,30.5686,79.584
+Chamoli_Joshimath_RuralBuffer,Chamoli,30.5256,79.588
+Chamoli_Karnaprayag_Core,Chamoli,30.2587,79.2183
+Chamoli_Karnaprayag_SemiUrban,Chamoli,30.2767,79.2363
+Chamoli_Karnaprayag_RuralBuffer,Chamoli,30.2337,79.2403
+Rudraprayag_Rudraprayag_Core,Rudraprayag,30.2844,78.9811
+Rudraprayag_Rudraprayag_SemiUrban,Rudraprayag,30.3024,78.9991
+Rudraprayag_Rudraprayag_RuralBuffer,Rudraprayag,30.2594,79.0031
+Rudraprayag_Ukhimath_Core,Rudraprayag,30.5165,79.0956
+Rudraprayag_Ukhimath_SemiUrban,Rudraprayag,30.5345,79.1136
+Rudraprayag_Ukhimath_RuralBuffer,Rudraprayag,30.4915,79.1176
+Rudraprayag_Augustmuni_Core,Rudraprayag,30.3941,79.0264
+Rudraprayag_Augustmuni_SemiUrban,Rudraprayag,30.4121,79.0444
+Rudraprayag_Augustmuni_RuralBuffer,Rudraprayag,30.3691,79.0484
+Nainital_Haldwani_Core,Nainital,29.2183,79.513
+Nainital_Haldwani_SemiUrban,Nainital,29.2363,79.531
+Nainital_Haldwani_RuralBuffer,Nainital,29.1933,79.535
+Nainital_Nainital_Core,Nainital,29.3919,79.4542
+Nainital_Nainital_SemiUrban,Nainital,29.4099,79.4722
+Nainital_Nainital_RuralBuffer,Nainital,29.3669,79.4762
+Nainital_Ramnagar_Core,Nainital,29.3948,79.1265
+Nainital_Ramnagar_SemiUrban,Nainital,29.4128,79.1445
+Nainital_Ramnagar_RuralBuffer,Nainital,29.3698,79.1485
+Nainital_Kathgodam_Core,Nainital,29.2661,79.5469
+Nainital_Kathgodam_SemiUrban,Nainital,29.2841,79.5649
+Nainital_Kathgodam_RuralBuffer,Nainital,29.2411,79.5689
+Udham Singh Nagar_Rudrapur_Core,Udham Singh Nagar,28.9875,79.4141
+Udham Singh Nagar_Rudrapur_SemiUrban,Udham Singh Nagar,29.0055,79.4321
+Udham Singh Nagar_Rudrapur_RuralBuffer,Udham Singh Nagar,28.9625,79.4361
+Udham Singh Nagar_Kashipur_Core,Udham Singh Nagar,29.2104,78.9619
+Udham Singh Nagar_Kashipur_SemiUrban,Udham Singh Nagar,29.2284,78.9799
+Udham Singh Nagar_Kashipur_RuralBuffer,Udham Singh Nagar,29.1854,78.9839
+Udham Singh Nagar_Khatima_Core,Udham Singh Nagar,28.9213,79.9708
+Udham Singh Nagar_Khatima_SemiUrban,Udham Singh Nagar,28.9393,79.9888
+Udham Singh Nagar_Khatima_RuralBuffer,Udham Singh Nagar,28.8963,79.9928
+Udham Singh Nagar_Pantnagar_Core,Udham Singh Nagar,29.0222,79.4908
+Udham Singh Nagar_Pantnagar_SemiUrban,Udham Singh Nagar,29.0402,79.5088
+Udham Singh Nagar_Pantnagar_RuralBuffer,Udham Singh Nagar,28.9972,79.5128
+Almora_Almora_Core,Almora,29.5892,79.6467
+Almora_Almora_SemiUrban,Almora,29.6072,79.6647
+Almora_Almora_RuralBuffer,Almora,29.5642,79.6687
+Almora_Ranikhet_Core,Almora,29.6434,79.4322
+Almora_Ranikhet_SemiUrban,Almora,29.6614,79.4502
+Almora_Ranikhet_RuralBuffer,Almora,29.6184,79.4542
+Almora_Dwarahat_Core,Almora,29.7768,79.4262
+Almora_Dwarahat_SemiUrban,Almora,29.7948,79.4442
+Almora_Dwarahat_RuralBuffer,Almora,29.7518,79.4482
+Pithoragarh_Pithoragarh_Core,Pithoragarh,29.5829,80.2182
+Pithoragarh_Pithoragarh_SemiUrban,Pithoragarh,29.6009,80.2362
+Pithoragarh_Pithoragarh_RuralBuffer,Pithoragarh,29.5579,80.2402
+Pithoragarh_Dharchula_Core,Pithoragarh,29.8453,80.5432
+Pithoragarh_Dharchula_SemiUrban,Pithoragarh,29.8633,80.5612
+Pithoragarh_Dharchula_RuralBuffer,Pithoragarh,29.8203,80.5652
+Pithoragarh_Didihat_Core,Pithoragarh,29.8021,80.2465
+Pithoragarh_Didihat_SemiUrban,Pithoragarh,29.8201,80.2645
+Pithoragarh_Didihat_RuralBuffer,Pithoragarh,29.7771,80.2685
+Bageshwar_Bageshwar_Core,Bageshwar,29.8362,79.7713
+Bageshwar_Bageshwar_SemiUrban,Bageshwar,29.8542,79.7893
+Bageshwar_Bageshwar_RuralBuffer,Bageshwar,29.8112,79.7933
+Bageshwar_Kapkot_Core,Bageshwar,29.9412,79.8981
+Bageshwar_Kapkot_SemiUrban,Bageshwar,29.9592,79.9161
+Bageshwar_Kapkot_RuralBuffer,Bageshwar,29.9162,79.9201
+Bageshwar_Garur_Core,Bageshwar,29.8931,79.6189
+Bageshwar_Garur_SemiUrban,Bageshwar,29.9111,79.6369
+Bageshwar_Garur_RuralBuffer,Bageshwar,29.8681,79.6409
+Champawat_Champawat_Core,Champawat,29.3361,80.091
+Champawat_Champawat_SemiUrban,Champawat,29.3541,80.109
+Champawat_Champawat_RuralBuffer,Champawat,29.3111,80.113
+Champawat_Tanakpur_Core,Champawat,29.0722,80.1069
+Champawat_Tanakpur_SemiUrban,Champawat,29.0902,80.1249
+Champawat_Tanakpur_RuralBuffer,Champawat,29.0472,80.1289
+Champawat_Lohaghat_Core,Champawat,29.4042,80.0847
+Champawat_Lohaghat_SemiUrban,Champawat,29.4222,80.1027
+Champawat_Lohaghat_RuralBuffer,Champawat,29.3792,80.1067

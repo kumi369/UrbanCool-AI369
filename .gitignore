@@ -1,0 +1,21 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local data and logs
+urbancool_history.db
+catboost_info/
+.streamlit/secrets.toml
+.env
+
+# Original uncompressed model (over GitHub's 100 MB limit)
+models/random_forest_regressor_original.pkl
+
+# Duplicates of the files in raw_nasa/
+/Uttarakhand-UHI-*-results.csv
+
+# Personal viva notes
+UrbanCool_AI_Hinglish_Viva_Master_Guide.pdf
+smsr_viva_pdf.py
